@@ -111,6 +111,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [LiveKit browser client SDK](https://github.com/livekit/client-sdk-js) -  Add real-time video, audio and data features to your JavaScript/TypeScript app.
 - [MediaStreamRecorder](https://github.com/streamproc/MediaStreamRecorder) - Cross browser audio/video/screen recording.
 - [MultiStreamsMixer](https://github.com/muaz-khan/MultiStreamsMixer) - JavaScript library that allows you pass multiple streams (e.g. screen+camera or multiple-cameras) and get single stream.
+- [NET browser SDK](https://github.com/ai-2070/net/tree/master/net/crates/net/browser-ts) - Multiplayer state for browser games over WebRTC data channels: one player's page hosts the world, others join peer to peer and see only what they're allowed to.
 - [NetplayJS](https://github.com/rameshvarun/netplayjs) - Make P2P multiplayer browser games, no server hosting or synchronization code required, powered by rollback netcode + WebRTC.
 - [P2P Media Loader](https://github.com/Novage/p2p-media-loader) - An open-source engine for P2P streaming of live and on demand video directly in a web browser HTML page.
 - [p2p.js](https://github.com/nuzulul/p2p.js) - Alternative simple api WebRTC library with auto matchmaking without signaling server.
