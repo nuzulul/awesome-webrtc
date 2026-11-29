@@ -124,6 +124,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [rtcstats](https://github.com/rtcstats/rtcstats) - WebRTC observability toolkit: instruments RTCPeerConnection to capture getStats and the full API call trace, with a server for storing and analyzing sessions.
 - [simple-peer](https://github.com/feross/simple-peer) - Simple WebRTC video, voice, and data channels.
 - [simple-peer-files](https://github.com/subins2000/simple-peer-files) - A library to send files over WebRTC.
+- [Titli Video SDK](https://github.com/titli-video-sdk/titli-video-sdk-js) - Browser and Node.js SDK for a hosted LiveKit-based service: 1:1 video and voice calls with an App Key and no backend, media servers in India, billed per participant-minute (proprietary licence, source on GitHub).
 - [trystero](https://github.com/dmotz/trystero) - Build instant multiplayer webapps, no server required.
 - [video-stream-merger](https://github.com/t-mullen/video-stream-merger) - Merge multiple video MediaStreams into one composite.
 - [webConnect.js](https://github.com/nuzulul/webConnect.js) - Auto WebRTC Mesh P2P Network without signaling server.
