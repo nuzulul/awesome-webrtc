@@ -239,6 +239,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 ### Screen
 
 - [Deskreen](https://github.com/pavlobu/deskreen) - Turns any device with a web browser into a secondary screen for your computer.
+- [Glass](https://github.com/Ntarasiuk/glass) - Low-latency remote desktop for macOS and Linux in any browser, with end-to-end encrypted WebRTC links for reaching it from anywhere.
 - [laplace](https://github.com/adamyordan/laplace) - Laplace is an open-source project to enable screen sharing directly via browser.
 - [Odin](https://github.com/chukitow/odin) - An open-source screen recorder built with web technology.
 - [pear-rec](https://github.com/027xiguapi/pear-rec) - Screenshot, screen recording, audio recording, and video recording software based on Electron.
