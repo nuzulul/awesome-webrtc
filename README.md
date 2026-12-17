@@ -227,6 +227,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [RealtimeClipboard](https://github.com/akshaynikhare/RealtimeClipboard) - End-to-end encrypted clipboard sync between devices, with files sent peer-to-peer.
 - [ShareDrop](https://github.com/szimek/sharedrop) - Easy P2P file transfer powered by WebRTC - inspired by Apple AirDrop.
 - [Snapdrop](https://github.com/RobinLinus/snapdrop) - A Progressive Web App for local file sharing.
+- [TossFox](https://tossfox.com/) - Browser-to-browser file transfers over WebRTC with QR pairing and an encrypted WebSocket fallback.
 - [WebDrop](https://github.com/subins2000/WebDrop) - Easiest group P2P File & Message transfer in browser with WebRTC.
 - [WIFIDrop](https://github.com/nuzulul/wifidrop) - Instant transfer unlimited size of files over WIFI powered by WebRTC.
 - [zero-share](https://github.com/ntsd/zero-share) - A client-side secure P2P file sharing using WebRTC.
