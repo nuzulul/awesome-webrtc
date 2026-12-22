@@ -255,6 +255,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [Kurento](https://github.com/Kurento/kurento) - Kurento Media Server is responsible for media transmission, processing, loading and recording.
 - [Kraken](https://github.com/MixinNetwork/kraken) - High performance WebRTC SFU implemented with pure Go.
 - [livekit](https://github.com/livekit/livekit) - End-to-end stack for WebRTC. SFU media server and SDKs.
+- [YAMS Server](https://github.com/Leonezz/media-server) - Rust media server for WHIP ingest and WHEP playback with simulcast layer selection.
 
 ### Streaming
 
