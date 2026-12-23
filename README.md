@@ -214,6 +214,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 
 ### File Transfer
 
+- [file.tc](https://www.file.tc/) - Send files, texts and links from one browser to another with a short code or QR, also between different networks.
 - [filedrop](https://github.com/mat-sz/filedrop) - WebRTC E2E encrypted file transfer - React + Node.js.
 - [Filegogo](https://github.com/a-wing/filegogo) - A file transfer tool that can be used in the browser WebRTC p2p.
 - [FilePizza](https://github.com/kern/filepizza) - Peer-to-peer file transfers in your browser.
