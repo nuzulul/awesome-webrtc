@@ -292,6 +292,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 ### Tool
 
 - [flok](https://github.com/munshkr/flok) - Web-based P2P collaborative editor for live coding sounds and images.
+- [meeting-speed-benchmark](https://github.com/FlicLabs/meeting-speed-benchmark) - Playwright + Chromium CDP + WebRTC getStats() benchmark suite for measuring browser video meeting join speed, latency, and low-bandwidth stability (150-350 kbps).
 - [neko](https://github.com/m1k1o/neko) - A self hosted virtual browser that runs in docker and uses WebRTC.
 - [Parkerr](https://github.com/oxedom/parker) - Parking detection and monitoring webapp that runs entirely in the browser.
 - [Project S.A.T.U.R.D.A.Y](https://github.com/GRVYDEV/S.A.T.U.R.D.A.Y) - A toolbox for working with WebRTC, Audio and AI.
