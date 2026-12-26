@@ -280,6 +280,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) - Simple, Secure, Fast Real-Time Video Conferences Up to 4k and 60fps, compatible with all browsers and platforms.
 - [MiroTalk SFU](https://github.com/miroslavpejic85/mirotalksfu) - Simple, Secure, Scalable Real-Time Video Conferences Up to 4k, compatible with all browsers and platforms.
 - [Nettu Meet](https://github.com/fmeringdal/nettu-meet) - Open source video conferencing system for tutors.
+- [Open Translate Meet](https://github.com/emreocell/Open-Translate-Meet) - Self-hosted video meetings with a live AI interpreter; everyone hears the others in their own language.
 - [OpenVidu](https://github.com/OpenVidu/openvidu) - Create custom videoconference services with ease.
 - [Plug-N-Meet](https://github.com/mynaparrot/plugNmeet-server) - WebRTC based Scalable, High Performance, Open source web conferencing system using Livekit.
 - [persianmeet](https://github.com/sunmobiir/persianmeet) - Free Adobe Connect Alternatives.
