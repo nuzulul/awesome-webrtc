@@ -139,6 +139,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [medooze-media-server](https://github.com/medooze/media-server-node) - WebRTC Media Server for Node.js.
 - [node-datachannel](https://github.com/murat-dogan/node-datachannel) - Easy to use WebRTC data channels and media transport. libdatachannel node bindings.
 - [node-webrtc](https://github.com/node-webrtc/node-webrtc) - Node.js Native Addon that provides bindings to WebRTC.
+- [webrtc-node](https://github.com/webrtc-node/webrtc) - Data channels with the browser API and prebuilt binaries for Linux, macOS and Windows.
 - [werift-webrtc](https://github.com/shinyoshiaki/werift-webrtc) - WebRTC Implementation for TypeScript (Node.js), includes ICE/DTLS/SCTP/RTP/SRTP/WEBM/MP4.
 
 
