@@ -274,6 +274,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [call-me](https://github.com/miroslavpejic85/call-me) - Your Go-To for Instant Video Calls!
 - [edumeet](https://github.com/edumeet/edumeet) - Multiparty web-meetings using mediasoup and WebRTC.
 - [Galene](https://github.com/jech/galene) - Videoconferencing server that is easy to deploy and requires moderate server resources.
+- [hngt](https://github.com/kuroi17/hangout) - Zero-account public video hangout directory and doodle lobby with instant WebRTC rooms.
 - [Jitsi Meet](https://github.com/jitsi/jitsi-meet) - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
 - [kollokvium](https://github.com/coloquium/kollokvium) - Online meetings made easy, secure and private for everyone.
 - [mediasoup](https://github.com/versatica/mediasoup/) - Cutting Edge WebRTC Video Conferencing.
