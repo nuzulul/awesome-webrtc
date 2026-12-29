@@ -234,6 +234,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 ### Game
 
 - [allkaraoke](https://github.com/Asvarox/allkaraoke) - Online Karaoke game with pitch detection in your browser.
+- [Dogfight '44](https://github.com/SmartALB/dogfight-44) - Open-source WWII air combat browser game using WebRTC for multiplayer arenas with 2–6 pilots.
 - [The Superviral Word Game](https://github.com/the-illarionov/the-superviral-word-game) - A Vue word game based on the Yakut national sport "Mas-wrestling". Uses XState for state management, WebRTC for multiplayer and has custom WebGL engine.
 
 ### Screen
