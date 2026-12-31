@@ -219,6 +219,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 - [FilePizza](https://github.com/kern/filepizza) - Peer-to-peer file transfers in your browser.
 - [Floe](https://floe.one/) - Browser and CLI peer-to-peer file transfer over WebRTC; file data never touches a server.
 - [GFile](https://github.com/Antonito/gfile) - Direct file transfer over WebRTC.
+- [Look Ma No Cloud](https://lookmanocloud.com) - Direct browser-to-browser 4K/8K video transfer and live cut review over E2EE WebRTC DataChannels with direct-to-disk streaming (File System Access API / OPFS) and NLE marker export (.fcpxml/.edl/.xml).
 - [PairDrop](https://github.com/schlagmichdoch/PairDrop) - Local file sharing in your browser.
 - [peermesh](https://github.com/perguth/peermesh) - Exchange files p2p and e2e encrypted over a fully meshed network in your browser using WebRTC.
 - [Pipe File Transfer](https://github.com/Sh3b0/pft) - Web application for real-time file transfer using WebRTC.
