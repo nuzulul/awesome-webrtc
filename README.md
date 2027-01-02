@@ -214,6 +214,7 @@ Community list of awesome WebRTC projects, apps, tools, libraries and more.
 
 ### File Transfer
 
+- [DevHolster File Transfer](https://devholster.com/network/p2p-file-transfer/) - Browser-to-browser sending over an encrypted data channel, streamed straight to disk in Chrome and Edge. No account, no server copy.
 - [filedrop](https://github.com/mat-sz/filedrop) - WebRTC E2E encrypted file transfer - React + Node.js.
 - [Filegogo](https://github.com/a-wing/filegogo) - A file transfer tool that can be used in the browser WebRTC p2p.
 - [FilePizza](https://github.com/kern/filepizza) - Peer-to-peer file transfers in your browser.
